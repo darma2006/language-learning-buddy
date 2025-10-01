@@ -1,0 +1,23 @@
+{
+  "name": "language-learning-buddy",
+  "version": "1.0.0",
+  "description": "project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darma2006/language-learning-buddy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/darma2006/language-learning-buddy/issues"
+  },
+  "homepage": "https://github.com/darma2006/language-learning-buddy#readme",
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
+}
